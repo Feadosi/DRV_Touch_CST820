@@ -1,0 +1,3 @@
+../Core/Src/cst820.c:22:6:CST820_Init	1
+../Core/Src/cst820.c:33:9:CST820_ReadReg	1
+../Core/Src/cst820.c:40:6:CST820_ReadTouch	2
